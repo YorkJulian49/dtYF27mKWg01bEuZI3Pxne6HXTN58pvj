@@ -58,7 +58,8 @@
         "com.fqapp.fqapp",
         "cn.toside.music.mobile",
         "app.bilimusic.mobile",
-        "com.android.purebilibili"
+        "com.android.purebilibili",
+        "io.github.axuitomo.cfstgui"
       ]
     }
   ]
