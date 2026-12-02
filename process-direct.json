@@ -27,7 +27,8 @@
         "player-host.exe",
         "HipsDaemon.exe",
         "fqapp.exe",
-        "lx-music-desktop.exe"
+        "lx-music-desktop.exe",
+        "cfst-gui.exe"
       ]
     }
   ]
