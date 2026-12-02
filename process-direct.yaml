@@ -39,3 +39,5 @@ payload:
   - PROCESS-NAME,fqapp.exe
   # lx-music
   - PROCESS-NAME,lx-music-desktop.exe
+  # cfst-gui
+  - PROCESS-NAME,cfst-gui.exe
