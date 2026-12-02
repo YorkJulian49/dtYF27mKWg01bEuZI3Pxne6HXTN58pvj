@@ -1,0 +1,212 @@
+{
+  {
+    "tag": "geosite-private",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/private.srs"
+  },
+  {
+    "tag": "geoip-private",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geoip/private.srs"
+  },
+  {
+    "tag": "anti-ad",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/privacy-protection-tools/anti-ad.github.io/master/docs/anti-ad-sing-box.srs"
+  },
+  {
+    "tag": "geosite-ads",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/category-ads-all.srs"
+  },
+  {
+    "tag": "geosite-httpdns",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/httpdns.srs"
+  },
+  {
+    "tag": "package-direct",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/package-direct.json"
+  },
+  {
+    "tag": "process-antibrowser",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/process-antibrowser.json"
+  },
+  {
+    "tag": "process-direct",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/process-direct.json"
+  },
+  {
+    "tag": "globalblock",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/globalblock.json"
+  },
+  {
+    "tag": "globalproxy",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/globalproxy.json"
+  },
+  {
+    "tag": "globaldirect",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/globaldirect.json"
+  },
+  {
+    "tag": "antibrowser",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/antibrowser.json"
+  },
+  {
+    "tag": "geosite-googlefcm",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/googlefcm.srs"
+  },
+  {
+    "tag": "geosite-google",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/google.srs"
+  },
+  {
+    "tag": "geosite-facebook",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/facebook.srs"
+  },
+  {
+    "tag": "geosite-cryptocurrency",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/category-cryptocurrency.srs"
+  },
+  {
+    "tag": "cryptoplus",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/cryptoplus.json"
+  },
+  {
+    "tag": "geosite-ai",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/category-ai-!cn.srs"
+  },
+  {
+    "tag": "geosite-tiktok",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/tiktok.srs"
+  },
+  {
+    "tag": "geosite-github",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/github.srs"
+  },
+  {
+    "tag": "geosite-bing",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/bing.srs"
+  },
+  {
+    "tag": "geosite-microsoft",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/microsoft.srs"
+  },
+  {
+    "tag": "geosite-epic",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/epicgames.srs"
+  },
+  {
+    "tag": "geosite-steam",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/steam.srs"
+  },
+  {
+    "tag": "geosite-paypal",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/paypal.srs"
+  },
+  {
+    "tag": "geosite-spotify",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/spotify.srs"
+  },
+  {
+    "tag": "geosite-icloud",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/icloud.srs"
+  },
+  {
+    "tag": "applepush",
+    "type": "remote",
+    "format": "source",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/applepush.json"
+  },
+  {
+    "tag": "geosite-apple",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/apple.srs"
+  },
+  {
+    "tag": "geosite-gfw",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/gfw.srs"
+  },
+  {
+    "tag": "geosite-geolocation-!cn",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.srs"
+  },
+  {
+    "tag": "geoip-telegram",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geoip/telegram.srs"
+  },
+  {
+    "tag": "geosite-ai-cn",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geosite/category-ai-cn.srs"
+  },
+  {
+    "tag": "china-direct",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://accel.829797.xyz/https://raw.githubusercontent.com/YorkJulian49/dtYF27mKWg01bEuZI3Pxne6HXTN58pvj/refs/heads/main/direct.srs"
+  },
+  {
+    "tag": "geoip-cn",
+    "type": "remote",
+    "format": "binary",
+    "url": "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@sing/geo/geoip/cn.srs"
+  }
+}
