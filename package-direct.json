@@ -60,7 +60,8 @@
         "app.bilimusic.mobile",
         "com.android.purebilibili",
         "io.github.axuitomo.cfstgui",
-        "com.musicdl.app.util"
+        "com.musicdl.app.util",
+        "com.aryan.reader.oss"
       ]
     }
   ]
