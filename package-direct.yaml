@@ -1,62 +1,123 @@
 payload:
-  # - PROCESS-NAME,com.tencent.mm # 微信
-  # - PROCESS-NAME,com.eg.android.AlipayGphone # 支付宝
-  # - PROCESS-NAME,hk.alipay.wallet # AlipayHK
-  - PROCESS-NAME,com.google.android.projection.gearhead #android auto
-  - PROCESS-NAME,com.google.android.apps.scone #adaptive connectivity services
-  - PROCESS-NAME,com.tencent.mtt #QQ浏览器
-  - PROCESS-NAME,com.tencent.mobileqq #QQ 
-  - PROCESS-NAME,com.youdao.dict #网易有道词典
-  - PROCESS-NAME,com.youdao.hindict #U-Dictionary
-  - PROCESS-NAME,com.didjdk.adbhelper #甲壳虫ADB助手
-  - PROCESS-NAME,com.alicloud.databox #阿里云盘
-  - PROCESS-NAME,com.baidu.netdisk #百度网盘
-  - PROCESS-NAME,com.xunlei.downloadprovider #迅雷
-  - PROCESS-NAME,com.oray.sunlogin #向日葵远程控制
-  - PROCESS-NAME,com.eusoft.eudic #欧路词典
-  - PROCESS-NAME,com.github.tvbox.osc.jun #tvbox
-  - PROCESS-NAME,io.legado.app.release #阅读
-  - PROCESS-NAME,com.tencent.tmgp.sgame #王者荣耀
-  - PROCESS-NAME,com.tencent.lolm #英雄联盟手游
-  - PROCESS-NAME,com.tencent.jkchess #金铲铲之战
-  - PROCESS-NAME,com.tencent.tmgp.pubgmhd #和平精英
-  - PROCESS-NAME,de.danoeh.antennapod #antennapod
-  - PROCESS-NAME,com.apple.android.music #apple music
-  - PROCESS-NAME,com.cfnat.app #cfnat manager
-  - PROCESS-NAME,com.bilingify.readest #readest
-  - PROCESS-NAME,com.tmri.app.main #交管12123
-  - PROCESS-NAME,ctrip.android.view #携程旅行
-  - PROCESS-NAME,com.Qunar #去哪儿旅行
-  - PROCESS-NAME,com.taobao.trip #飞猪旅行
-  - PROCESS-NAME,com.sdu.didi.psnger #滴滴出行
-  - PROCESS-NAME,com.MobileTicket #铁路12306
-  - PROCESS-NAME,com.umetrip.android.msky.app #航旅纵横
-  - PROCESS-NAME,com.baidu.BaiduMap #百度地图
-  - PROCESS-NAME,com.autonavi.minimap #高德地图
-  - PROCESS-NAME,com.youku.phone #优酷视频
-  - PROCESS-NAME,com.tencent.qqlive #腾讯视频
-  - PROCESS-NAME,tv.pps.mobile #爱奇艺
-  - PROCESS-NAME,tv.danmaku.bili #哔哩哔哩
-  - PROCESS-NAME,air.tv.douyu.android #斗鱼
-  - PROCESS-NAME,com.smile.gifmaker #快手
-  - PROCESS-NAME,com.ss.android.ugc.aweme #抖音
-  - PROCESS-NAME,com.sina.weibo #微博
-  - PROCESS-NAME,com.xingin.xhs #小红书
-  - PROCESS-NAME,com.zhihu.android #知乎
-  - PROCESS-NAME,com.tencent.weread #微信读书 
-  - PROCESS-NAME,com.taobao.idlefish #闲鱼
-  - PROCESS-NAME,com.taobao.taobao #淘宝
-  - PROCESS-NAME,com.tmall.wireless #天猫
-  - PROCESS-NAME,com.jingdong.app.mall #京东
-  - PROCESS-NAME,com.xunmeng.pinduoduo #拼多多
-  - PROCESS-NAME,com.sankuai.meituan #美团
-  - PROCESS-NAME,com.sankuai.meituan.takeoutnew #美团外卖
-  - PROCESS-NAME,com.cfdata.web #cfdata-web
-  - PROCESS-NAME,org.breezyweather #Breezy Weather
-  - PROCESS-NAME,org.handmadeideas.floccus #Floccus
-  - PROCESS-NAME,com.fqapp.fqapp #什锦铺
-  - PROCESS-NAME,cn.toside.music.mobile #lx-music
-  - PROCESS-NAME,app.bilimusic.mobile #BiliMusic
-  - PROCESS-NAME,com.android.purebilibili #BiliPai
-  - PROCESS-NAME,io.github.axuitomo.cfstgui #CFST-GUI
-  - PROCESS-NAME,com.musicdl.app.util #MusicDL
+  # 微信
+  # - PROCESS-NAME,com.tencent.mm 
+  # 支付宝
+  # - PROCESS-NAME,com.eg.android.AlipayGphone 
+  # AlipayHK
+  # - PROCESS-NAME,hk.alipay.wallet 
+  # android auto
+  - PROCESS-NAME,com.google.android.projection.gearhead 
+  # adaptive connectivity services
+  - PROCESS-NAME,com.google.android.apps.scone 
+  # QQ浏览器
+  - PROCESS-NAME,com.tencent.mtt 
+  # QQ 
+  - PROCESS-NAME,com.tencent.mobileqq 
+  # 网易有道词典
+  - PROCESS-NAME,com.youdao.dict 
+  # U-Dictionary
+  - PROCESS-NAME,com.youdao.hindict 
+  # 甲壳虫ADB助手
+  - PROCESS-NAME,com.didjdk.adbhelper 
+  # 阿里云盘
+  - PROCESS-NAME,com.alicloud.databox 
+  # 百度网盘
+  - PROCESS-NAME,com.baidu.netdisk 
+  # 迅雷
+  - PROCESS-NAME,com.xunlei.downloadprovider 
+  # 向日葵远程控制
+  - PROCESS-NAME,com.oray.sunlogin 
+  # 欧路词典
+  - PROCESS-NAME,com.eusoft.eudic 
+  # tvbox
+  - PROCESS-NAME,com.github.tvbox.osc.jun 
+  # 阅读
+  - PROCESS-NAME,io.legado.app.release 
+  # 王者荣耀
+  - PROCESS-NAME,com.tencent.tmgp.sgame 
+  # 英雄联盟手游
+  - PROCESS-NAME,com.tencent.lolm 
+  # 金铲铲之战
+  - PROCESS-NAME,com.tencent.jkchess 
+  # 和平精英
+  - PROCESS-NAME,com.tencent.tmgp.pubgmhd 
+  # antennapod
+  - PROCESS-NAME,de.danoeh.antennapod 
+  # apple music
+  - PROCESS-NAME,com.apple.android.music 
+  # cfnat manager
+  - PROCESS-NAME,com.cfnat.app 
+  # readest
+  - PROCESS-NAME,com.bilingify.readest 
+  # 交管12123
+  - PROCESS-NAME,com.tmri.app.main 
+  # 携程旅行
+  - PROCESS-NAME,ctrip.android.view 
+  # 去哪儿旅行
+  - PROCESS-NAME,com.Qunar 
+  # 飞猪旅行
+  - PROCESS-NAME,com.taobao.trip 
+  # 滴滴出行
+  - PROCESS-NAME,com.sdu.didi.psnger 
+  # 铁路12306
+  - PROCESS-NAME,com.MobileTicket 
+  # 航旅纵横
+  - PROCESS-NAME,com.umetrip.android.msky.app 
+  # 百度地图
+  - PROCESS-NAME,com.baidu.BaiduMap 
+  # 高德地图
+  - PROCESS-NAME,com.autonavi.minimap 
+  # 优酷视频
+  - PROCESS-NAME,com.youku.phone 
+  # 腾讯视频
+  - PROCESS-NAME,com.tencent.qqlive 
+  # 爱奇艺
+  - PROCESS-NAME,tv.pps.mobile 
+  # 哔哩哔哩
+  - PROCESS-NAME,tv.danmaku.bili 
+  # 斗鱼
+  - PROCESS-NAME,air.tv.douyu.android 
+  # 快手
+  - PROCESS-NAME,com.smile.gifmaker 
+  # 抖音
+  - PROCESS-NAME,com.ss.android.ugc.aweme 
+  # 微博
+  - PROCESS-NAME,com.sina.weibo 
+  # 小红书
+  - PROCESS-NAME,com.xingin.xhs 
+  # 知乎
+  - PROCESS-NAME,com.zhihu.android 
+  # 微信读书 
+  - PROCESS-NAME,com.tencent.weread 
+  # 闲鱼
+  - PROCESS-NAME,com.taobao.idlefish 
+  # 淘宝
+  - PROCESS-NAME,com.taobao.taobao 
+  # 天猫
+  - PROCESS-NAME,com.tmall.wireless 
+  # 京东
+  - PROCESS-NAME,com.jingdong.app.mall 
+  # 拼多多
+  - PROCESS-NAME,com.xunmeng.pinduoduo 
+  # 美团
+  - PROCESS-NAME,com.sankuai.meituan 
+  # 美团外卖
+  - PROCESS-NAME,com.sankuai.meituan.takeoutnew 
+  # cfdata-web
+  - PROCESS-NAME,com.cfdata.web 
+  # Breezy Weather
+  - PROCESS-NAME,org.breezyweather 
+  # Floccus
+  - PROCESS-NAME,org.handmadeideas.floccus 
+  # 什锦铺
+  - PROCESS-NAME,com.fqapp.fqapp 
+  # lx-music
+  - PROCESS-NAME,cn.toside.music.mobile 
+  # BiliMusic
+  - PROCESS-NAME,app.bilimusic.mobile 
+  # BiliPai
+  - PROCESS-NAME,com.android.purebilibili 
+  # CFST-GUI
+  - PROCESS-NAME,io.github.axuitomo.cfstgui 
+  # MusicDL
+  - PROCESS-NAME,com.musicdl.app.util 
