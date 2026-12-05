@@ -123,3 +123,5 @@ payload:
   - PROCESS-NAME,com.musicdl.app.util 
   # Episteme
   - PROCESS-NAME,com.aryan.reader.oss
+  # XMPlus
+  - PROCESS-NAME,teikengstudio.xmplu
