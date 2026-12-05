@@ -29,7 +29,8 @@
         "fqapp.exe",
         "lx-music-desktop.exe",
         "cfst-gui.exe",
-        "music-dl-desktop-go.exe"
+        "music-dl-desktop-go.exe",
+        "music-dl-desktop-rust.exe"
       ]
     }
   ]
