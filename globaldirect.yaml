@@ -1,21 +1,16 @@
 payload:
-  # 代理webui
-  - DOMAIN,clash.razord.top
+  - DOMAIN,clash.razord.top # 代理webui
   - DOMAIN,yacd.metacubex.one
   - DOMAIN,yacd.haishan.me
   - DOMAIN,d.metacubex.one
   - DOMAIN,board.zash.run.place
-  # cdn镜像
-  - DOMAIN,cdn.jsdelivr.net
+  - DOMAIN,cdn.jsdelivr.net # cdn镜像
   - DOMAIN,testingcf.jsdelivr.net
   - DOMAIN-SUFFIX,ghproxy.com
   - DOMAIN-SUFFIX,accel.829797.xyz
-  # sub-store
-  - DOMAIN,subs.839797.xyz
-  # readest
-  - DOMAIN-SUFFIX,readest.com
-  # 人人视频
-  - DOMAIN-SUFFIX,qwapp.top
+  - DOMAIN,subs.839797.xyz # sub-store
+  - DOMAIN-SUFFIX,readest.com # readest
+  - DOMAIN-SUFFIX,qwapp.top # 人人视频
   - DOMAIN-SUFFIX,azwlkj.com
   - DOMAIN-SUFFIX,gxzmei.com
   - DOMAIN-SUFFIX,rrmj.plus
