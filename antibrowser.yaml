@@ -1,19 +1,25 @@
 payload:
-  - DOMAIN,browser-fingerprint-assets.oss-cn-hongkong.aliyuncs.com
-  - DOMAIN,bitbrowser-images.oss-accelerate.aliyuncs.com
-  - DOMAIN,bitbrowser-images.oss-cn-hongkong.aliyuncs.com
-  - DOMAIN,browser-extend-hk.oss-cn-hongkong.aliyuncs.com
-  - DOMAIN,ixspy-cn.oss-cn-hangzhou.aliyuncs.com
+  # smartproxy
   - DOMAIN-SUFFIX,decodo.com
   - DOMAIN-SUFFIX,smartproxy.com
+  # virtualbrowser
   - DOMAIN-SUFFIX,virtualbrowser.cc
+  # ixbrowser
+  - DOMAIN,ixspy-cn.oss-cn-hangzhou.aliyuncs.com
   - DOMAIN-SUFFIX,ixbrowser.com
   - DOMAIN-SUFFIX,ix-y.com
   - DOMAIN-SUFFIX,ixspy.cn
   - DOMAIN-SUFFIX,ixspy.com
+  # bitbrowser
+  - DOMAIN,bitbrowser-images.oss-accelerate.aliyuncs.com
+  - DOMAIN,bitbrowser-images.oss-cn-hongkong.aliyuncs.com
   - DOMAIN-SUFFIX,bitbrowser.net
   - DOMAIN-SUFFIX,bitbrowser.cn
+  # gologin
   - DOMAIN-SUFFIX,gologin.com
+  # 待归类
+  - DOMAIN,browser-fingerprint-assets.oss-cn-hongkong.aliyuncs.com
+  - DOMAIN,browser-extend-hk.oss-cn-hongkong.aliyuncs.com
   - DOMAIN-SUFFIX,vbhub.net
   - IP-CIDR,27.148.248.196/32,no-resolve
 
