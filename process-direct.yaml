@@ -43,3 +43,5 @@ payload:
   - PROCESS-NAME,cfst-gui.exe
   # music-dl-desktop-go
   - PROCESS-NAME,music-dl-desktop-go.exe
+  # music-dl-desktop-rust
+  - PROCESS-NAME,music-dl-desktop-rust.exe
