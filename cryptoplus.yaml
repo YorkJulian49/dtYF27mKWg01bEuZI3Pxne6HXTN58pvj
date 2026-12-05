@@ -1,6 +1,6 @@
 payload:
   # binance
-  - DOMAIN,static.bscdnweb.com
+  - DOMAIN,static.bscdnweb.com 
   - DOMAIN,dquery.sintral.me
   - DOMAIN,www.asterdex.tv
   - DOMAIN,www.asterdex.com
@@ -17,7 +17,7 @@ payload:
   - IP-CIDR,120.79.244.149/32,no-resolve
   - IP-CIDR,172.66.1.246/32,no-resolve
   # okx
-  - DOMAIN,toblog.tobsnssdk.com
+  - DOMAIN,toblog.tobsnssdk.com 
   - DOMAIN,dkapi.geetest.com
   - DOMAIN,jpush.coinall.ltd
   - DOMAIN,cloudauth-device.cn-hongkong.aliyuncs.com
@@ -36,9 +36,9 @@ payload:
   - IP-CIDR,106.14.157.106/32,no-resolve
   - IP-CIDR,139.196.189.101/32,no-resolve
   # okx
-  - DOMAIN,static.coinall.ltd
+  - DOMAIN,static.coinall.ltd 
   # noones
-  - DOMAIN,noonessupport.zendesk.com
+  - DOMAIN,noonessupport.zendesk.com 
   - DOMAIN,aacdn.nagich.com
   - DOMAIN,static.wdgtsrc.com
   - DOMAIN,gcaptcha4.geetest.com
