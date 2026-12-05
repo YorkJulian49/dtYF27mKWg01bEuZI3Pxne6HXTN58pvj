@@ -28,7 +28,8 @@
         "HipsDaemon.exe",
         "fqapp.exe",
         "lx-music-desktop.exe",
-        "cfst-gui.exe"
+        "cfst-gui.exe",
+        "music-dl-desktop-go.exe"
       ]
     }
   ]
