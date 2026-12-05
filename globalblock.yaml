@@ -1,12 +1,16 @@
 payload:
-  - DOMAIN,api.mgtool.cn # 超级双开助手
-  - DOMAIN,ota.googlezip.net # pixel更新规则
+  # 超级双开助手
+  - DOMAIN,api.mgtool.cn 
+  # pixel更新规则
+  - DOMAIN,ota.googlezip.net 
   - DOMAIN,ota-cache1.googlezip.net
   - DOMAIN,ota-cache2.googlezip.net
-  - DOMAIN,update.googleapis.com # chrome浏览器
+  # chrome浏览器
+  - DOMAIN,update.googleapis.com 
   - DOMAIN,clients2.google.com
   - DOMAIN,updates.bravesoftware.com
-  - DOMAIN,ocsp.apple.com # apple更新规则
+  # apple更新规则
+  - DOMAIN,ocsp.apple.com 
   - DOMAIN,mesu.apple.com
   - DOMAIN,gdmf.apple.com
   - DOMAIN,xp.apple.com
@@ -16,13 +20,18 @@ payload:
   - DOMAIN,radarsubmissions.apple.com
   - DOMAIN,iphonesubmissions.apple.com
   - DOMAIN,ocsp.int-x3.letsencrypt.org
-  - DOMAIN,xzy1y.ysepan.com # 麒麟虚拟机同步器规则
+  # 麒麟虚拟机同步器规则
+  - DOMAIN,xzy1y.ysepan.com 
   - DOMAIN,xzy1y.ys168.com
-  - DOMAIN,ad.ldplayer.net # 雷电模拟器规则
-  - DOMAIN-SUFFIX,mt2.cn # MT Manager
-  - DOMAIN-SUFFIX,solseedr.cn # Bilibili PCDN / Maoer FM
+  # 雷电模拟器规则
+  - DOMAIN,ad.ldplayer.net 
+  # MT Manager
+  - DOMAIN-SUFFIX,mt2.cn 
+  # Bilibili PCDN / Maoer FM
+  - DOMAIN-SUFFIX,solseedr.cn 
   - DOMAIN-SUFFIX,solseed.cn
-  - DOMAIN-SUFFIX,ppgslb.cn # Pai Ou Cloud PCDN
+  # Pai Ou Cloud PCDN
+  - DOMAIN-SUFFIX,ppgslb.cn 
   - DOMAIN-SUFFIX,eeeam.com
   - DOMAIN-SUFFIX,pocedsgslb.com
   - DOMAIN-SUFFIX,paigod.work
@@ -53,7 +62,8 @@ payload:
   - DOMAIN-SUFFIX,scsd.cn
   - DOMAIN-SUFFIX,xyxyzz.com
   - DOMAIN-SUFFIX,ppio.net.cn
-  - DOMAIN-SUFFIX,mcdn.bilivideo.cn # Bilibili PCDN Blockage
+  # Bilibili PCDN Blockage
+  - DOMAIN-SUFFIX,mcdn.bilivideo.cn 
   - DOMAIN-SUFFIX,mcdn.bilivideo.com
   - DOMAIN-SUFFIX,ppio.bilivideo.com
   - DOMAIN-SUFFIX,kodo.bilivideo.com
@@ -85,10 +95,12 @@ payload:
   - DOMAIN-SUFFIX,roongeimahwo.com
   - DOMAIN-SUFFIX,kaiwaijaicai.com
   - DOMAIN-SUFFIX,ourdvsss.com
-  - DOMAIN,data.bilibili.com # Bilibili Telemetry, crazy sending speed...
+  # Bilibili Telemetry, crazy sending speed...
+  - DOMAIN,data.bilibili.com 
   - DOMAIN,dataflow.biliapi.com
   - DOMAIN,cm.bilibili.com
-  - DOMAIN-SUFFIX,zhenxyun.cn # Bilibili PCDN (ZhenXuanYun 臻选云（湖北）科技有限公司)
+  # Bilibili PCDN (ZhenXuanYun 臻选云（湖北）科技有限公司)
+  - DOMAIN-SUFFIX,zhenxyun.cn 
   - DOMAIN-SUFFIX,zhenxcloud.cn
   - DOMAIN-SUFFIX,zhenidc.cn
   - DOMAIN-SUFFIX,zxycdn.cn
@@ -96,6 +108,7 @@ payload:
   - DOMAIN-SUFFIX,zhenxuancdn.cn
   - DOMAIN-SUFFIX,zhenxuancloud.com
   - DOMAIN-SUFFIX,zhenxyun.cn
-  - DOMAIN-KEYWORD,smogfly # PCDN Blockage
+  # PCDN Blockage
+  - DOMAIN-KEYWORD,smogfly 
   - DOMAIN-KEYWORD,wuchuyun
   - DOMAIN-KEYWORD,wuchucloud
