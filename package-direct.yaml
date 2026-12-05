@@ -121,3 +121,5 @@ payload:
   - PROCESS-NAME,io.github.axuitomo.cfstgui 
   # MusicDL
   - PROCESS-NAME,com.musicdl.app.util 
+  # Episteme
+  - PROCESS-NAME,com.aryan.reader.oss
