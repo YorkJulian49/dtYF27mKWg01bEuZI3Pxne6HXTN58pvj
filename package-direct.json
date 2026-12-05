@@ -59,7 +59,8 @@
         "cn.toside.music.mobile",
         "app.bilimusic.mobile",
         "com.android.purebilibili",
-        "io.github.axuitomo.cfstgui"
+        "io.github.axuitomo.cfstgui",
+        "com.musicdl.app.util"
       ]
     }
   ]
