@@ -3,26 +3,27 @@
   "rules": [
     {
       "domain": [
-        "browser-fingerprint-assets.oss-cn-hongkong.aliyuncs.com",
+        "ixspy-cn.oss-cn-hangzhou.aliyuncs.com",
         "bitbrowser-images.oss-accelerate.aliyuncs.com",
         "bitbrowser-images.oss-cn-hongkong.aliyuncs.com",
+        "browser-fingerprint-assets.oss-cn-hongkong.aliyuncs.com",
+        "browser-fingerprint-assets-new.oss-accelerate.aliyuncs.com",
         "browser-extend-hk.oss-cn-hongkong.aliyuncs.com",
-        "ixspy-cn.oss-cn-hangzhou.aliyuncs.com"
+        "browser-cache-hk-new.oss-cn-hongkong.aliyuncs.com"
       ],
       "domain_suffix": [
         "decodo.com",
         "smartproxy.com",
         "virtualbrowser.cc",
+        "vbhub.net",
         "ixbrowser.com",
         "ix-y.com",
         "ixspy.cn",
         "ixspy.com",
         "bitbrowser.net",
         "bitbrowser.cn",
-        "gologin.com",
-        "vbhub.net"
+        "gologin.com"
       ]
     }
   ]
 }
-
