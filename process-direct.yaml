@@ -45,3 +45,5 @@ payload:
   - PROCESS-NAME,music-dl-desktop-go.exe 
   # music-dl-desktop-rust
   - PROCESS-NAME,music-dl-desktop-rust.exe 
+  # XMPlus
+  - PROCESS-NAME,XMPlus.exe
