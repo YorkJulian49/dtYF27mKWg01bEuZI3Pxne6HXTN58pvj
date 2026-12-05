@@ -1,11 +1,8 @@
 payload:
-  # 饭太硬
-  - DOMAIN-SUFFIX,饭太硬.com
+  - DOMAIN-SUFFIX,饭太硬.com # 饭太硬
   - DOMAIN-SUFFIX,xn--sss604efuw.com
-  # ldmnq map
-  - DOMAIN,gps.ldmnq.com
-  # HGhub
-  - DOMAIN-SUFFIX,drleao.cn
+  - DOMAIN,gps.ldmnq.com # ldmnq map
+  - DOMAIN-SUFFIX,drleao.cn # HGhub
   - DOMAIN-SUFFIX,hzjvlo.cn
   - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.ai
