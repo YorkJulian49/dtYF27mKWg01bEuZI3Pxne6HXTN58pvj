@@ -59,3 +59,4 @@ payload:
   - PROCESS-NAME,app.bilimusic.mobile #BiliMusic
   - PROCESS-NAME,com.android.purebilibili #BiliPai
   - PROCESS-NAME,io.github.axuitomo.cfstgui #CFST-GUI
+  - PROCESS-NAME,com.musicdl.app.util #MusicDL
