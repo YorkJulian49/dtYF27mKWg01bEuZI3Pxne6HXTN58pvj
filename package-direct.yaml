@@ -1,10 +1,10 @@
 payload:
-  # 微信
-  # - PROCESS-NAME,com.tencent.mm 
-  # 支付宝
-  # - PROCESS-NAME,com.eg.android.AlipayGphone 
   # AlipayHK
   # - PROCESS-NAME,hk.alipay.wallet 
+  # 微信
+  - PROCESS-NAME,com.tencent.mm 
+  # 支付宝
+  - PROCESS-NAME,com.eg.android.AlipayGphone 
   # android auto
   - PROCESS-NAME,com.google.android.projection.gearhead 
   # adaptive connectivity services
