@@ -49,4 +49,4 @@ payload:
   - PROCESS-NAME,XMPlus.exe
   # xiugou_tv
   - PROCESS-NAME,xiugou_tv.exe
-  - PROCESS-PATH-REGEX,(?i).*xiugou-tv[\\/]runtime[\\/]jre[\\/]bin[\\/]java\.exe$
+  - PROCESS-PATH-REGEX,.*\\xiugou-tv\\runtime\\jre\\bin\\java\.exe$
