@@ -61,7 +61,8 @@
         "com.android.purebilibili",
         "io.github.axuitomo.cfstgui",
         "com.musicdl.app.util",
-        "com.aryan.reader.oss"
+        "com.aryan.reader.oss",
+        "app.panda.mobile"
       ]
     }
   ]
