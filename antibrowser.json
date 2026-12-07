@@ -10,7 +10,9 @@
         "browser-fingerprint-assets-new.oss-accelerate.aliyuncs.com",
         "browser-extend-hk.oss-cn-hongkong.aliyuncs.com",
         "browser-cache-hk-new.oss-cn-hongkong.aliyuncs.com"
-      ],
+      ]
+    },
+    {
       "domain_suffix": [
         "decodo.com",
         "smartproxy.com",
@@ -23,11 +25,12 @@
         "bitbrowser.net",
         "bitbrowser.cn",
         "gologin.com"
-      ],
+      ]
+    },
+    {
       "ip_cidr": [
         "152.53.229.225/32"
       ]
     }
   ]
 }
-
