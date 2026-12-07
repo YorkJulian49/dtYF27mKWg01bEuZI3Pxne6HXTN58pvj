@@ -34,7 +34,7 @@
         "xiugou_tv.exe"
       ],
       "process_path_regex": [
-        ".*\\xiugou-tv\\runtime\\jre\\bin\\java\.exe$"
+        ".*\\\\xiugou-tv\\\\runtime\\\\jre\\\\bin\\\\java\\.exe$"
       ]
     }
   ]
