@@ -32,10 +32,12 @@
         "music-dl-desktop-go.exe",
         "music-dl-desktop-rust.exe",
         "xiugou_tv.exe"
-      ],
+      ]
+    },
+    {
       "process_path_regex": [
         "(?i).*//xiugou-tv//runtime//jre//bin//java.exe"
       ]
-    }
+    ]
   ]
 }
