@@ -38,6 +38,6 @@
       "process_path_regex": [
         "(?i).*//xiugou-tv//runtime//jre//bin//java.exe"
       ]
-    ]
+    }
   ]
 }
