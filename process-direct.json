@@ -30,7 +30,8 @@
         "lx-music-desktop.exe",
         "cfst-gui.exe",
         "music-dl-desktop-go.exe",
-        "music-dl-desktop-rust.exe"
+        "music-dl-desktop-rust.exe",
+        "xiugou_tv.exe"
       ]
     }
   ]
