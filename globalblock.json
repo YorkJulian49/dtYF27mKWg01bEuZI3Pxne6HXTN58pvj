@@ -26,7 +26,9 @@
         "data.bilibili.com",
         "dataflow.biliapi.com",
         "cm.bilibili.com"
-      ],
+      ]
+    },
+    {
       "domain_suffix": [
         "mt2.cn",
         "solseedr.cn",
@@ -102,7 +104,9 @@
         "zhenxuancdn.cn",
         "zhenxuancloud.com",
         "zhenxyun.cn"
-      ],
+      ]
+    },
+    {
       "domain_keyword": [
         "smogfly",
         "wuchuyun",
