@@ -31,8 +31,6 @@ payload:
   - PROCESS-NAME,readest.exe 
   # CFData
   - PROCESS-NAME,CFData.exe 
-  # CineFlow
-  - PROCESS-NAME,CineFlow.exe 
   # 火绒
   - PROCESS-NAME,HipsDaemon.exe 
   # fqapp
