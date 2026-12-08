@@ -4,10 +4,10 @@ payload:
   - DOMAIN-SUFFIX,xn--sss604efuw.com
   - DOMAIN,gps.ldmnq.com # ldmnq map
   # HGhub
+  - DOMAIN,huangguoai.pages.de
   - DOMAIN-SUFFIX,drleao.cn 
   - DOMAIN-SUFFIX,hzjvlo.cn
   - DOMAIN-SUFFIX,tjyyjk.cn
   - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,huangguoai.ai
-  - DOMAIN-SUFFIX,huangguoai.pages.dev
   
