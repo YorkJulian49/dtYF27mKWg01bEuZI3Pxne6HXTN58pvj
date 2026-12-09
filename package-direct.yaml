@@ -125,7 +125,5 @@ payload:
   - PROCESS-NAME,com.aryan.reader.oss
   # XMPlus
   - PROCESS-NAME,teikengstudio.xmplu
-  # Panda
-  - PROCESS-NAME,app.panda.mobile
   # myMusic
   - PROCESS-NAME,com.github.mytv.music
