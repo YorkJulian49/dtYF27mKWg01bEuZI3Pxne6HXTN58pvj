@@ -35,8 +35,8 @@ payload:
   - PROCESS-NAME,HipsDaemon.exe 
   # fqapp
   - PROCESS-NAME,fqapp.exe 
-  # lx-music
-  - PROCESS-NAME,lx-music-desktop.exe 
+  # molia
+  - PROCESS-NAME,molia.exe 
   # cfst-gui
   - PROCESS-NAME,cfst-gui.exe 
   # music-dl-desktop-go
