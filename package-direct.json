@@ -64,7 +64,8 @@
         "io.github.axuitomo.cfstgui",
         "com.musicdl.app.util",
         "com.aryan.reader.oss",
-        "app.panda.mobile"
+        "app.panda.mobile",
+        "com.github.mytv.music"
       ]
     }
   ]
