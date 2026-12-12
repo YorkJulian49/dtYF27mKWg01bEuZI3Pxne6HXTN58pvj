@@ -123,5 +123,5 @@ payload:
   - PROCESS-NAME,com.musicdl.app.util 
   # XMPlus
   - PROCESS-NAME,teikengstudio.xmplu
-  # myMusic
-  - PROCESS-NAME,com.github.mytv.music
+  # AnhePlayer
+  - PROCESS-NAME,com.dd3boh.outertune
