@@ -64,8 +64,7 @@
         "io.github.axuitomo.cfstgui",
         "com.musicdl.app.util",
         "teikengstudio.xmplu",
-        "com.dd3boh.outertune",
-        "com.inkpage.reader"
+        "com.dd3boh.outertune"
       ]
     }
   ]
