@@ -32,7 +32,7 @@ payload:
   # tvbox
   - PROCESS-NAME,com.github.tvbox.osc.jun 
   # 阅读
-  - PROCESS-NAME,io.legado.app.release 
+  - PROCESS-NAME,com.legado.app.release 
   # 王者荣耀
   - PROCESS-NAME,com.tencent.tmgp.sgame 
   # 英雄联盟手游
@@ -125,5 +125,3 @@ payload:
   - PROCESS-NAME,teikengstudio.xmplu
   # AnhePlayer
   - PROCESS-NAME,com.dd3boh.outertune
-  # 夜读
-  - PROCESS-NAME,com.inkpage.reader
