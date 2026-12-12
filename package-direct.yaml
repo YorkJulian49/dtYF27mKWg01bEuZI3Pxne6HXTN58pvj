@@ -125,3 +125,5 @@ payload:
   - PROCESS-NAME,teikengstudio.xmplu
   # AnhePlayer
   - PROCESS-NAME,com.dd3boh.outertune
+  # 夜读
+  - PROCESS-NAME,com.inkpage.reader
