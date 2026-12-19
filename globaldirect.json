@@ -12,12 +12,14 @@
         "testingcf.jsdelivr.net",
         "ghproxy.homeboyc.cn",
         "github.akams.cn",
+        "fastly.jsdelivr.net",
         "subs.839797.xyz", 
         "subtitle-ali.jimihua.plus"
       ]
     },
     {
-      "domain_suffix": [        
+      "domain_suffix": [ 
+        "ghfast.top",
         "gh-proxy.com",
         "gh-proxy.org",
         "ghproxy.net",
