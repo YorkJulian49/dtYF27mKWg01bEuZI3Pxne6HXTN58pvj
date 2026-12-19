@@ -10,11 +10,14 @@ payload:
   - DOMAIN,testingcf.jsdelivr.net
   - DOMAIN,ghproxy.homeboyc.cn
   - DOMAIN,github.akams.cn
+  - DOMAIN,fastly.jsdelivr.net
+  - DOMAIN-SUFFIX,ghfast.top
   - DOMAIN-SUFFIX,gh-proxy.com
   - DOMAIN-SUFFIX,gh-proxy.org
   - DOMAIN-SUFFIX,ghproxy.net
   - DOMAIN-SUFFIX,ghproxy.com
   - DOMAIN-SUFFIX,accel.829797.xyz
+  
   # sub-store
   - DOMAIN,subs.839797.xyz 
   # readest
