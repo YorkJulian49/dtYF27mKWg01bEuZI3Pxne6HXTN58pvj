@@ -8,6 +8,11 @@ payload:
   # cdn镜像
   - DOMAIN,cdn.jsdelivr.net 
   - DOMAIN,testingcf.jsdelivr.net
+  - DOMAIN,ghproxy.homeboyc.cn
+  - DOMAIN,github.akams.cn
+  - DOMAIN-SUFFIX,gh-proxy.com
+  - DOMAIN-SUFFIX,gh-proxy.org
+  - DOMAIN-SUFFIX,ghproxy.net
   - DOMAIN-SUFFIX,ghproxy.com
   - DOMAIN-SUFFIX,accel.829797.xyz
   # sub-store
