@@ -3,23 +3,28 @@
   "rules": [
     {
       "domain": [
-        "clash.razord.top",
+        "clash.razord.top", 
         "yacd.metacubex.one",
         "yacd.haishan.me",
         "d.metacubex.one",
         "board.zash.run.place",
-        "cdn.jsdelivr.net",
+        "cdn.jsdelivr.net", 
         "testingcf.jsdelivr.net",
-        "accel.829797.xyz",
-        "subs.839797.xyz",
+        "ghproxy.homeboyc.cn",
+        "github.akams.cn",
+        "subs.839797.xyz", 
         "subtitle-ali.jimihua.plus"
       ]
     },
     {
       "domain_suffix": [        
+        "gh-proxy.com",
+        "gh-proxy.org",
+        "ghproxy.net",
         "ghproxy.com",
-        "readest.com",
-        "qwapp.top",
+        "accel.829797.xyz",
+        "readest.com", 
+        "qwapp.top", 
         "azwlkj.com",
         "gxzmei.com",
         "rrmj.plus",
