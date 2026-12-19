@@ -17,7 +17,6 @@ payload:
   - DOMAIN-SUFFIX,ghproxy.net
   - DOMAIN-SUFFIX,ghproxy.com
   - DOMAIN-SUFFIX,accel.829797.xyz
-  
   # sub-store
   - DOMAIN,subs.839797.xyz 
   # readest
