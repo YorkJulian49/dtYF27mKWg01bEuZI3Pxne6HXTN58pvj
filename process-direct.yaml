@@ -48,3 +48,5 @@ payload:
   # xiugou_tv
   - PROCESS-NAME,xiugou_tv.exe
   - PROCESS-PATH-REGEX,(?i).*\\xiugou-tv\\runtime\\jre\\bin\\java.exe
+  # Ghost-Downloader-3
+  - PROCESS-NAME,Ghost-Downloader-3.exe
