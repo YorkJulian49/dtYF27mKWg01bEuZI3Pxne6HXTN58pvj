@@ -29,8 +29,8 @@ payload:
   - PROCESS-NAME,TomatoNovelDownloader.exe 
   # Readest
   - PROCESS-NAME,readest.exe 
-  # CFData
-  - PROCESS-NAME,CFData.exe 
+  # cfdata
+  - PROCESS-NAME,cfdata.exe 
   # 火绒
   - PROCESS-NAME,HipsDaemon.exe 
   # fqapp
