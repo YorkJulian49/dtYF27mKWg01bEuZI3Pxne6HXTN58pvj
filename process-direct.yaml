@@ -20,8 +20,6 @@ payload:
   - PROCESS-NAME,xllite.exe
   - PROCESS-NAME,DownloadSDKServer.exe
   - PROCESS-NAME,Xmp.exe
-  # Vibing
-  - PROCESS-NAME,Vibing.exe 
   # 向日葵
   - PROCESS-NAME,AweSun.exe 
   - PROCESS-NAME,awesun_guard.exe
