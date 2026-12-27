@@ -36,7 +36,7 @@ payload:
   - IP-CIDR,106.14.157.106/32,no-resolve
   - IP-CIDR,139.196.189.101/32,no-resolve
   # coinall
-  - DOMAIN-SUFFIX,static.coinall.ltd
+  - DOMAIN-SUFFIX,coinall.ltd
   # noones
   - DOMAIN,noonessupport.zendesk.com 
   - DOMAIN,aacdn.nagich.com
