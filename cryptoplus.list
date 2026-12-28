@@ -7,14 +7,23 @@ DOMAIN,www.asterdex.mobi
 DOMAIN,www.bnw3w.com
 DOMAIN,nbstream.bnw3w.com
 DOMAIN-SUFFIX,ap-northeast-1.elb.amazonaws.com
+IP-CIDR,8.133.231.173/32,no-resolve
 IP-CIDR,8.210.73.205/32,no-resolve
-IP-CIDR,47.106.171.207/32,no-resolve
+IP-CIDR,39.96.16.38/32,no-resolve
+IP-CIDR,43.139.115.210/32,no-resolve
 IP-CIDR,47.106.111.2/32,no-resolve
+IP-CIDR,47.106.171.207/32,no-resolve
+IP-CIDR,47.106.193.36/32,no-resolve
 IP-CIDR,106.15.179.166/32,no-resolve
 IP-CIDR,116.62.79.64/32,no-resolve
+IP-CIDR,116.62.80.87/32,no-resolve
 IP-CIDR,120.24.233.110/32,no-resolve
+IP-CIDR,120.25.76.84/32,no-resolve
 IP-CIDR,120.79.244.149/32,no-resolve
+IP-CIDR,139.196.92.26/32,no-resolve
 IP-CIDR,172.66.1.246/32,no-resolve
+IP-CIDR,182.254.194.76/32,no-resolve
+
 # okx
 DOMAIN,toblog.tobsnssdk.com
 DOMAIN,dkapi.geetest.com
