@@ -29,3 +29,5 @@ payload:
   - DOMAIN-SUFFIX,yichengwlkj.com
   - DOMAIN-SUFFIX,qwdjapp.com
   - DOMAIN,subtitle-ali.jimihua.plus
+  # cdn优选
+  - DOMAIN-SUFFIX,supperman.ccwu.cc
